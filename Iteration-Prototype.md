@@ -18,3 +18,13 @@ My preceding prototype consisted of working around visual and sound effects to c
 4. How do you feel about the game pacing? Is it too slow/fast or just right?
 5. Did you encounter any issues?
 6. Any comments or recommendations to improve my game? :>
+
+---
+*Assets*  
+Haiyoooo, Jafar Dakhan & LisadiKaprio
+
+*Music*  
+Little Nightmare 2 - The Nome in the Attic
+
+
+ 
